@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wayloop | The Better Way to Pause</title>
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            color: #2d3436;
+            background-color: #ffffff;
+        }
+
+        header {
+            background: #0984e3; /* Professional blue representing trust and modern mobility */
+            color: #ffffff;
+            padding: 1.5rem 0;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1545143333-636a6619f74f?auto=format&fit=crop&w=1500&q=80'); /* Placeholder highway image */
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            font-style: italic;
+            font-weight: 300;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .intro h2 {
+            color: #0984e3;
+            font-size: 2rem;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #fdfdfd;
+            border: 1px solid #eee;
+            padding: 30px;
+            border-radius: 12px;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #0984e3;
+            margin-top: 0;
+        }
+
+        .contact-section {
+            background: #f4f7f6;
+            padding: 60px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        footer {
+            background: #2d3436;
+            color: #dfe6e9;
+            text-align: center;
+            padding: 30px;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#vision">Vision</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Wayloop</h1>
+        <p>The Better Way to Pause</p>
+    </section>
+
+    <div class="container" id="vision">
+        <div class="intro">
+            <h2>Transforming the Indian Highway Experience</h2>
+            <p>Wayloop is a premium, modular highway transit cluster designed for the modern traveler. We represent safety, sustainability, and a refreshing oasis on your journey.</p>
+        </div>
+
+        <div class="services" id="amenities">
+            <div class="card">
+                <h3>Smart Restrooms</h3>
+                <p>Ultra-clean, touchless, and hygienically maintained facilities designed for comfort and dignity.</p>
+            </div>
+            <div class="card">
+                <h3>EV Charging</h3>
+                <p>High-speed electric vehicle charging stations to keep your sustainable journey moving forward.</p>
+            </div>
+            <div class="card">
+                <h3>AC Sleeping Pods</h3>
+                <p>Secure, climate-controlled pods for a quick, restorative rest during long-distance travel.</p>
+            </div>
+            <div class="card">
+                <h3>Curated Food Courts</h3>
+                <p>Healthy, high-quality dining options in a clean and welcoming environment.</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="contact-section" id="contact">
+        <h2>Connect With Us</h2>
+        <p>Interested in our modular transit solutions? Get in touch.</p>
+        <p><strong>Email:</strong> info@wayloop.in</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Wayloop. All rights reserved.<br>Modern Mobility | Safety | Sustainability</p>
+    </footer>
+
+</body>
+</html>
